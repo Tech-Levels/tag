@@ -1,12 +1,19 @@
 # @tech-levels/tag
 
-Tag (assinatura) de rodapé dos sites da Tech LEVELS: "Desenvolvido por [logo] Tech LEVELS". Componente React sem dependências, funciona em Server Component do Next.js (React 19).
+> Tag (assinatura) de rodapé dos sites da Tech LEVELS: "Desenvolvido por [logo] Tech LEVELS". Componente React sem dependências, funciona em Server Component do Next.js (React 19).
+
+| | |
+|---|---|
+| **Tipo** | Biblioteca (componente React, sem dependências) |
+| **Stack** | React, TypeScript |
+| **Distribuição** | GitHub (`github:Tech-Levels/tag#vX.Y.Z`), sem registry |
+| **Versão** | ver `package.json` e as tags do repositório |
 
 Padrão: Satoshi 14px Bold, gap de 8px entre texto, logo e nome. Logo no azul da marca (`#0778E8`), fixo. Texto cinza (`#757575`) parado e branco (`#fff`) no hover; no hover só o logo e o nome sobem 2px, o texto "Desenvolvido por" fica parado. Sem movimento com `prefers-reduced-motion`. Acessível: link em nova aba com "(abre em nova aba)" para leitor de tela e área de toque de 44px.
 
 ## Instalar
 
-```
+```bash
 npm i github:Tech-Levels/tag#v1.0.0
 ```
 
@@ -35,3 +42,7 @@ A fonte Satoshi vem do Fontshare (gratuita). Se o site já carrega a Satoshi, us
 ## Atualizar nos sites
 
 Mudou o logo ou o link aqui: subir a versão em `package.json`, criar a tag e, em cada site, trocar a tag no `package.json` pela nova. Esta mudança (hover e cores configuráveis, sem a marca pessoal) foi mantida em v1.0.0 por decisão do dono: mova a tag `v1.0.0` para o commit novo (`git tag -f v1.0.0 && git push -f origin v1.0.0`) e reinstale nos sites (`pnpm up @tech-levels/tag`, ou apague o lock da dependência).
+
+## Fluxo
+
+`main` é a versão publicada. Branch `tipo/descricao-curta`, PR com squash. Mudança visível mexe na versão do `package.json` e na tag, e cada site é atualizado depois.
